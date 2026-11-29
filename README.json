@@ -19,7 +19,7 @@
             "open_issues": 48,
             "owner": "whatwg",
             "repo": "usb",
-            "stars": 1412,
+            "stars": 1411,
             "topics": [
               "shipping-chromium"
             ]
@@ -319,7 +319,7 @@
             "open_issues": 61,
             "owner": "GoogleChrome",
             "repo": "chrome-extensions-samples",
-            "stars": 17899,
+            "stars": 17903,
             "topics": [
               "chrome"
             ]
@@ -342,7 +342,7 @@
             "open_issues": 61,
             "owner": "GoogleChrome",
             "repo": "chrome-extensions-samples",
-            "stars": 17899,
+            "stars": 17903,
             "topics": [
               "chrome"
             ]
@@ -365,7 +365,7 @@
             "open_issues": 48,
             "owner": "node-hid",
             "repo": "node-hid",
-            "stars": 1583,
+            "stars": 1584,
             "topics": [
               "electron",
               "hid",
@@ -427,7 +427,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:15:25.419Z",
+    "last_updated": "2026-11-29T12:28:56.577Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of resources relating to the WebHID (Human Interface Device) API",
