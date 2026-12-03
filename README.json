@@ -176,8 +176,8 @@
             "id": 189080231,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-12T20:56:57Z",
-            "open_issues": 11,
+            "last_commit": "2026-12-02T07:40:32Z",
+            "open_issues": 12,
             "owner": "Julusian",
             "repo": "node-elgato-stream-deck",
             "stars": 210,
@@ -235,8 +235,8 @@
             "id": 189080231,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-12T20:56:57Z",
-            "open_issues": 11,
+            "last_commit": "2026-12-02T07:40:32Z",
+            "open_issues": 12,
             "owner": "Julusian",
             "repo": "node-elgato-stream-deck",
             "stars": 210,
@@ -319,7 +319,7 @@
             "open_issues": 61,
             "owner": "GoogleChrome",
             "repo": "chrome-extensions-samples",
-            "stars": 17904,
+            "stars": 17905,
             "topics": [
               "chrome"
             ]
@@ -342,7 +342,7 @@
             "open_issues": 61,
             "owner": "GoogleChrome",
             "repo": "chrome-extensions-samples",
-            "stars": 17904,
+            "stars": 17905,
             "topics": [
               "chrome"
             ]
@@ -427,7 +427,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T21:53:59.237Z",
+    "last_updated": "2026-12-03T03:00:06.590Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of resources relating to the WebHID (Human Interface Device) API",
